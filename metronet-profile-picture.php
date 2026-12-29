@@ -1263,9 +1263,14 @@ class Metronet_Profile_Picture {
             'posts_per_page' => 5,
         );
 
-        $posts = get_posts( $args );
-        foreach ( $posts as &$post ) {
-            $post->permalink = get_permalink( $post->ID );
+        // Return only the fields the block uses.
+        $posts = array();
+        foreach ( get_posts( $args ) as $post ) {
+            $posts[] = array(
+                'ID'         => $post->ID,
+                'post_title' => $post->post_title,
+                'permalink'  => get_permalink( $post->ID ),
+            );
         }
         wp_send_json( $posts );
     }
