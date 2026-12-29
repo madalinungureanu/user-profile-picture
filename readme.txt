@@ -2,8 +2,8 @@
 Contributors: cozmoslabs, ronalfy, Alaadiaa
 Tags: users, user profile, gravatar, avatar, blocks
 Requires at least: 5.0
-Tested up to: 7.0
-Stable tag: 2.6.4
+Tested up to: 7.2
+Stable tag: 2.6.5
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -113,6 +113,10 @@ Yes, but you'll have to set a new profile image per site.  This is currently a l
 4. Gutenberg profile front-end
 
 == Changelog ==
+
+= 2.6.5 =
+* Released 2026-12-29
+* Fix: Security issue where users with the Contributor role could read extra fields from other users' posts. Thanks to Zackary Loevseth
 
 = 2.6.4 =
 * Released 2026-07-07
